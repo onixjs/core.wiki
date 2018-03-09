@@ -2,7 +2,7 @@ OnixJS - Documentation
 ================
 ![alt text](https://raw.githubusercontent.com/onixjs/core/master/misc/onix-splash.png "OnixJS")
 
-Welcome to the OnixJS Framework Documentation, here you will be able to learn how to install and create an entire project in OnixJS, from server applications / micro-services to client applications.
+Welcome to the OnixJS Documentation, here you will be able to learn how to install and create an entire project in OnixJS, from server applications / micro-services to client applications.
 
 # Overview
 
