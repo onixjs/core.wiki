@@ -4,7 +4,7 @@ OnixJS - Documentation
 
 Welcome to the OnixJS Documentation!
 
-In here you will be able to learn how to install and create an entire project in OnixJS, from server applications / micro-services to client applications.
+In here you will be able to learn how to install and create an entire project using OnixJS as your Node.JS Platform Choice, from server applications / micro-services to client applications.
 
 # Overview
 
