@@ -74,8 +74,20 @@ Since each `OnixJS Application` will run in their own process, `OnixJS` will act
 
 ### Create Boot File
 
-OnixJS makes really easy to boot your Applications, just create a new `src` directory and 
+OnixJS makes really easy to boot your Applications. Within your `src` directory, create a `index.ts` file with the following code:
 
+```js
+const config = require('../onix.config.json');
+import { HostBoot } from '@onixjs/core';
+// Create a new HostBoot instance for our OnixJS Config
+const boot: HostBoot = new HostBoot(config);
+// Run our OnixJS Context
+boot.run();
+````
+
+This will initialize your `OnixJS Context` and your `OnixJS Applications`.
+
+> HINT: The OnixJS [Service Host] will expose a OnixJS Context Schema in [http://127.0.0.1:3000](http://127.0.0.1:3000)
 
 [TypeScript]: https://www.typescriptlang.org/
 [Service Host]: http://arnon.me/soa-patterns/service-host/
