@@ -78,6 +78,7 @@ Since each `OnixJS Application` will run in their own process, `OnixJS` will act
 
 OnixJS makes really easy to boot your Applications. Within your `src` directory, create a `index.ts` file with the following code:
 
+`myproject/src/index.ts`
 ```js
 const config = require('../onix.config.json');
 import { HostBoot } from '@onixjs/core';
