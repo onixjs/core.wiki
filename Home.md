@@ -63,7 +63,7 @@ Example:
 `"FirstApp@first.app"`
 
 - **FirstApp**: The name of the class that the [Service Host] will initialize.
-- **first.app**: Directory naming convention, each app directory should end with `.app`
+- **first.app**: Directory naming convention, each app directory should end with `.app` and contain a `index.ts` file.
 
 Since each `OnixJS Application` will run in their own process, `OnixJS` will actually require knowing the physical location to create a new child process and execute the application from the given configuration.
 
