@@ -89,7 +89,7 @@ boot.run();
 
 This will initialize your `OnixJS Context` and your `OnixJS Applications`.
 
-> **HINT**: The OnixJS [Service Host] will expose a OnixJS Context Schema in [http://127.0.0.1:3000](http://127.0.0.1:3000)
+> **HINT**: The OnixJS [Service Host] will expose a **OnixJS Context Schema** that you can explore in [http://127.0.0.1:3000](http://127.0.0.1:3000)
 
 [TypeScript]: https://www.typescriptlang.org/
 [Service Host]: http://arnon.me/soa-patterns/service-host/
