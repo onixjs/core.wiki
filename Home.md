@@ -58,7 +58,7 @@ OnixJS is a **Service Oriented Architecture FrameWork**, between many other thin
 
 Now that you understand that, I will explain how the `OnixJS` [Service Host] initializes your application.
 
-Example:
+**Example**:
 
 `"FirstApp@first.app"`
 
