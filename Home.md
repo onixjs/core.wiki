@@ -36,11 +36,39 @@ Cool! its time to set up your first `OnixJS Context Environment`.
 > HINT: OnixJS Context refers to a set of OnixJS Applications running under the same [Service Host].
 
 ```sh
-$ mkdir myproject && cd myproject
-$ npm init
-$ npm install --save @onixjs/core
+$ cd myproject
 $ npm install --save-dev typescript @types/node
 ```
+
+### Create onix.config.json
+Create a configuration file that will be used to register `OnixJS Applications` within a `OnixJS Context`.
+
+```json
+{
+    "apps": [
+        "FirstApp@first.app",
+        "SecondApp@second.app"
+    ]
+}
+``` 
+
+The configuration is very self-descriptive, but there is something really important you need to understand from now and so on:
+
+OnixJS is a Service Oriented Architecture FrameWork, it means that services (in this case applications) will run independently and must be loosely coupled to ensure the high-availability of the entire system.
+
+Now that you understand that, I will explain how the `OnixJS` [Service Host] initializes your application.
+
+Example:
+
+`"FirstApp@first.app"`
+
+- **FirstApp**: The name of the class that the [Service Host] will initialize.
+- **first.app**: Directory naming convention, each app directory should end with `.app`
+
+
+> HINT: You can register the number of OnixJS Applications you require.
+> HINT2: OnixJS Applications run in separated system processes and ports.
+
 
 [Service Host]: http://arnon.me/soa-patterns/service-host/
 
