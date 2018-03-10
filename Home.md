@@ -97,25 +97,29 @@ Another basic configuration we require to make in order to have our project up a
 `myproject/tsconfig.json`
 ```json
 {
-    "compilerOptions": {
-      "emitDecoratorMetadata": true,
-      "experimentalDecorators": true,
-      "noImplicitAny": false,
-      "strictNullChecks": true,
-      "noUnusedLocals": true,
-      "lib": ["es2017", "dom"],
-      "module": "commonjs",
-      "moduleResolution": "node",
-      "target": "es2017",
-      "outDir": "dist",
-      "sourceMap": true,
-      "declaration": true
-    },
-    "include": ["src"],
-    "exclude": [
-      "node_modules"
-    ]
-  }
+  "compilerOptions": {
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "noImplicitAny": false,
+    "strictNullChecks": true,
+    "noUnusedLocals": true,
+    "lib": [
+      "es2017",
+      "dom"
+    ],
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "target": "es2017",
+    "outDir": "dist",
+    "sourceMap": true,
+    "declaration": true
+  },
+  "include": [
+    "src"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
 }
 ```
 ### Configure Excecution Script
