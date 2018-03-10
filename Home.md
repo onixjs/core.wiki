@@ -55,8 +55,6 @@ Create a configuration file that will be used to register `OnixJS Applications` 
 ```json
 {
     "apps": [
-        "FirstApp@first.app",
-        "SecondApp@second.app"
     ]
 }
 ``` 
@@ -65,7 +63,7 @@ The configuration is very self-descriptive, but now that you know that services 
 
 **Example**:
 
-`"FirstApp@first.app"`
+`**Register:** "FirstApp@first.app"`
 
 - **FirstApp**: The name of the class that the [Service Host] will initialize.
 - **first.app**: Directory naming convention, each app directory should end with `.app` and contain a `index.ts` file.
@@ -118,6 +116,33 @@ Another basic configuration we require to make in order to have our project up a
       "node_modules"
     ]
   }
+```
+### Configure Excecution Script
+
+Open your `package.json` file and configure the main file and then create the start script:
+
+```json
+{
+  "name": "myprojects",
+  "main": "dist/index.js"
+  "scripts": {
+    "start": "tsc && node dist/index.js"
+  }
+  ...
+}
+```
+
+### Test Project is Alive
+**Wow!** this is exciting, your very first `OnixJS Project`... Can't wait to run it and start creating amazing things.
+
+```sh
+$ cd myproject
+$ npm run start
+```
+
+If everything goes well you should be able to open [http://127.0.0.1:3000](http://127.0.0.1:3000) and see the following JSON Structure.
+
+```json
 ```
 
 [TypeScript]: https://www.typescriptlang.org/
