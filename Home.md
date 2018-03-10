@@ -20,3 +20,6 @@ A complete system is composed of multiple OnixJS Applications, each of these app
 
 That is why we bring the `OnixJS Application` concept up, in order to have a correctly structured Micro-Service, we need to add more concepts that will allow building our relatively small applications like rock-stars.
 
+# OnixJS High-Level Architecture
+
+![alt text](https://raw.githubusercontent.com/onixjs/core/master/misc/onix-architecture.png "OnixJS")
