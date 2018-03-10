@@ -52,11 +52,7 @@ Create a configuration file that will be used to register `OnixJS Applications` 
 }
 ``` 
 
-The configuration is very self-descriptive, but there is something really important you need to understand from now and so on:
-
-OnixJS is a **Service Oriented Architecture FrameWork**, between many other things it actually means that services (in this case applications) will run independently.
-
-Now that you understand that, I will explain how the `OnixJS` [Service Host] initializes your application.
+The configuration is very self-descriptive, but now that you know that services (in this case applications) will run independently, the `OnixJS` [Service Host] requires a specific configuration that initializes your application.
 
 **Example**:
 
