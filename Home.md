@@ -31,7 +31,7 @@ $ npm install --save @onixjs/core
 ```
 
 # Project Setup
-**Cool!** its time to set up your first `OnixJS Context Environment`, since this is a **FrameWork** built in [TypeScript], you will require to install the following development dependencies.
+**Cool!** it is time to set up your first `OnixJS Context Environment`, since this is a **FrameWork** built in [TypeScript], you will require to install the following development dependencies.
 
 ```sh
 $ cd myproject
