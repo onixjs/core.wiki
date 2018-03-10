@@ -31,11 +31,18 @@ $ npm install --save @onixjs/core
 ```
 
 # Project Setup
-Cool! its time to set up your first `OnixJS Context Environment`.
+**Cool!** its time to set up your first `OnixJS Context Environment`, since this is a framework built in typescript, you will require to install the following development dependencies.
 
 ```sh
 $ cd myproject
 $ npm install --save-dev typescript @types/node
+```
+
+Now simply create a `src` directory where your [TypeScript] files will be located:
+
+```sh
+$ cd myproject
+$ mkdir src
 ```
 
 > HINT: OnixJS Context refers to a set of OnixJS Applications running under the same [Service Host].
@@ -65,6 +72,11 @@ Since each `OnixJS Application` will run in their own process, `OnixJS` will act
 
 > HINT: You can register the number of OnixJS Applications you require.
 
+### Create Boot File
 
+OnixJS makes really easy to boot your Applications, just create a new `src` directory and 
+
+
+[TypeScript]: https://www.typescriptlang.org/
 [Service Host]: http://arnon.me/soa-patterns/service-host/
 
