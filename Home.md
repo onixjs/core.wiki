@@ -137,17 +137,26 @@ Open your `package.json` file and configure the main file and then create the st
 ```
 
 ### Test Project is Alive
-**Wow!** this is exciting, your very first `OnixJS Project`... Can't wait to run it and start creating amazing things.
+**Congratulations** this is exciting, your very first `OnixJS Project`.
 
 ```sh
 $ cd myproject
 $ npm run start
 ```
 
-If everything goes well you should be able to open [http://127.0.0.1:3000](http://127.0.0.1:3000) and see the following JSON Structure.
+Ok, though we have our project up and running, for now we will get a message like the following:
 
-```json
+```txt
+/myproject/node_modules/@onixjs/core/dist/src/core/host.boot.js:48
+            throw new Error('OnixJS: No apps to be loaded');
+            ^
+
+Error: OnixJS: No apps to be loaded
+    at new HostBoot (myproject/node_modules/@onixjs/core/dist/src/core/host.boot.js:48:19)
+
 ```
+
+Which basically is perfectly fine because it means our project is alive, but now we need to start creating our `OnixJS Applications`.
 
 [TypeScript]: https://www.typescriptlang.org/
 [Service Host]: http://arnon.me/soa-patterns/service-host/
