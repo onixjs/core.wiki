@@ -92,7 +92,7 @@ This will initialize your `OnixJS Context` and your `OnixJS Applications`.
 
 ### Configure Compiler
 
-Another basic configuration we require to make in order to have our project up and running is to create a `ts.config.json` file with the following contents:
+Another basic configuration we require to make in order to have our project up and running is to create a `tsconfig.json` file with the following contents:
 
 `myproject/tsconfig.json`
 ```json
