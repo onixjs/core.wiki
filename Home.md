@@ -25,10 +25,5 @@ That is why we bring the `OnixJS Application` concept up because in order to hav
 In order to start building a back-end system with OnixJS, the very first thing we have to do is to install the `@onixjs/core` package.
 
 ```sh
-$ npm install --save @onixjs/core
+$ npm install --save @onixjs/core && npm install --save-dev typescript, @types/node
 ```
-
-# Project Setup
-
-TODO
-
