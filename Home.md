@@ -54,7 +54,7 @@ Create a configuration file that will be used to register `OnixJS Applications` 
 
 The configuration is very self-descriptive, but there is something really important you need to understand from now and so on:
 
-OnixJS is a Service Oriented Architecture FrameWork, it means that services (in this case applications) will run independently and must be loosely coupled to ensure the high-availability of the entire system.
+OnixJS is a **Service Oriented Architecture FrameWork**, it means that services (in this case applications) will run independently and must be loosely coupled to ensure the high-availability of the entire system.
 
 Now that you understand that, I will explain how the `OnixJS` [Service Host] initializes your application.
 
@@ -65,9 +65,9 @@ Example:
 - **FirstApp**: The name of the class that the [Service Host] will initialize.
 - **first.app**: Directory naming convention, each app directory should end with `.app`
 
+Since each `OnixJS Application` will run in their own process, `OnixJS` will actually require knowing the physical location to create a new child process and execute the application from the given configuration.
 
 > HINT: You can register the number of OnixJS Applications you require.
-> HINT2: OnixJS Applications run in separated system processes and ports.
 
 
 [Service Host]: http://arnon.me/soa-patterns/service-host/
