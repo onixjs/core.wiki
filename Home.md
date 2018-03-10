@@ -116,6 +116,7 @@ Another basic configuration we require to make in order to have our project up a
       "node_modules"
     ]
   }
+}
 ```
 ### Configure Excecution Script
 
