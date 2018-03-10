@@ -45,7 +45,7 @@ $ cd myproject
 $ mkdir src
 ```
 
-> HINT: OnixJS Context refers to a set of OnixJS Applications running under the same [Service Host].
+> **HINT**: OnixJS Context refers to a set of OnixJS Applications running under the same [Service Host].
 
 ### Create onix.config.json
 Create a configuration file that will be used to register `OnixJS Applications` within a `OnixJS Context`.
@@ -70,7 +70,7 @@ The configuration is very self-descriptive, but now that you know that services 
 
 Since each `OnixJS Application` will run in their own process, `OnixJS` will actually require knowing the physical location to create a new child process and execute the application from the given configuration.
 
-> HINT: You can register the number of OnixJS Applications you require.
+> **HINT**: You can register the number of OnixJS Applications you require.
 
 ### Create Boot File
 
@@ -87,7 +87,7 @@ boot.run();
 
 This will initialize your `OnixJS Context` and your `OnixJS Applications`.
 
-> HINT: The OnixJS [Service Host] will expose a OnixJS Context Schema in [http://127.0.0.1:3000](http://127.0.0.1:3000)
+> **HINT**: The OnixJS [Service Host] will expose a OnixJS Context Schema in [http://127.0.0.1:3000](http://127.0.0.1:3000)
 
 [TypeScript]: https://www.typescriptlang.org/
 [Service Host]: http://arnon.me/soa-patterns/service-host/
