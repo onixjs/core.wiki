@@ -124,11 +124,10 @@ Open your `package.json` file and configure the main file and then create the st
 ```json
 {
   "name": "myprojects",
-  "main": "dist/index.js"
+  "main": "dist/index.js",
   "scripts": {
     "start": "tsc && node dist/index.js"
   }
-  ...
 }
 ```
 
