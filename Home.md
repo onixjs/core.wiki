@@ -131,7 +131,7 @@ Open your `package.json` file and configure the main file and then create the st
 }
 ```
 
-### Test Project is Alive
+### Test Project is Alive
 **Wow!** this is exciting, your very first `OnixJS Project`... Can't wait to run it and start creating amazing things.
 
 ```sh
