@@ -33,12 +33,12 @@ $ npm install --save @onixjs/core
 # Project Setup
 Cool! its time to set up your first `OnixJS Context Environment`.
 
-> HINT: OnixJS Context refers to a set of OnixJS Applications running under the same [Service Host].
-
 ```sh
 $ cd myproject
 $ npm install --save-dev typescript @types/node
 ```
+
+> HINT: OnixJS Context refers to a set of OnixJS Applications running under the same [Service Host].
 
 ### Create onix.config.json
 Create a configuration file that will be used to register `OnixJS Applications` within a `OnixJS Context`.
