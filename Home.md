@@ -18,7 +18,7 @@ Each of these Applications will run in their own system process, independent fro
 
 A complete system is composed of multiple OnixJS Applications, each of these applications must be loosely coupled to others, it must not depend on other applications to start up its own process, and even-though these micro-services are able to freely communicate, their inter-dependency should be subtle.
 
-That is why we bring the `OnixJS Application` concept up because, in order to have a correctly structured Micro-Service, we need to add more concepts that will allow building our small applications like rock-stars.
+That is why we bring the `OnixJS Application` concept up because, in order to have a correctly structured Micro-Service, we need to add more concepts that will allow building our relatively small applications like rock-stars.
 
 # Installation
 
