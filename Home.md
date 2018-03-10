@@ -92,6 +92,34 @@ This will initialize your `OnixJS Context` and your `OnixJS Applications`.
 
 > **HINT**: The OnixJS [Service Host] will expose a **OnixJS Context Schema** that you can explore in [http://127.0.0.1:3000](http://127.0.0.1:3000) and will later be used by the **OnixJS Client SDK**.
 
+### Configure Compiler
+
+Another basic configuration we require to make in order to have our project up and running is to create a `ts.config.json` file with the following contents:
+
+`myproject/ts.config.json`
+```json
+{
+    "compilerOptions": {
+      "emitDecoratorMetadata": true,
+      "experimentalDecorators": true,
+      "noImplicitAny": false,
+      "strictNullChecks": true,
+      "noUnusedLocals": true,
+      "lib": ["es2017", "dom"],
+      "module": "commonjs",
+      "moduleResolution": "node",
+      "target": "es2017",
+      "outDir": "dist",
+      "sourceMap": true,
+      "declaration": true
+    },
+    "include": ["src"],
+    "exclude": [
+      "node_modules"
+    ]
+  }
+```
+
 [TypeScript]: https://www.typescriptlang.org/
 [Service Host]: http://arnon.me/soa-patterns/service-host/
 
