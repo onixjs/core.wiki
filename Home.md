@@ -50,6 +50,8 @@ $ mkdir src
 ### Create onix.config.json
 Create a configuration file that will be used to register `OnixJS Applications` within a `OnixJS Context`.
 
+
+`myproject/onix.config.json`
 ```json
 {
     "apps": [
