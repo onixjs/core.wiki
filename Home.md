@@ -23,3 +23,7 @@ That is why we bring the `OnixJS Application` concept up, in order to have a cor
 # OnixJS High-Level Architecture
 
 ![alt text](https://raw.githubusercontent.com/onixjs/core/master/misc/onix-architecture.png "OnixJS")
+
+
+[TypeScript]: https://www.typescriptlang.org/
+[Service Host]: http://arnon.me/soa-patterns/service-host/
