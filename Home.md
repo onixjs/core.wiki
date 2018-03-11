@@ -12,7 +12,7 @@ In here you will be able to learn how to install and create an entire project us
 
 # OnixJS Applications / MicroServices
 
-The **OnixJS Platform** will allow you to create **SOA Services** represented as `Onix Applications`.
+The **OnixJS Platform** will allow you to create **SOA Services** represented as `OnixJS Applications`.
 
 Each of these Applications will run in their own system process, independent from any other app. Therefore if there is any crash on any of your applications, the rest of them will continue running while the **OnixJS** [Host Service] restarts the crashed application again.
 
