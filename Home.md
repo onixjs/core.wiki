@@ -6,6 +6,11 @@ OnixJS - Documentation
 
 In here you will be able to learn how to install and create an entire project using **OnixJS** as your **Node.JS Platform Choice**, from **OnixJS Applications / SOA Services** to **Client Applications**.
 
+> **Disclaimer**: This framework is in active development and won't be ready for production until we reach release candidate.
+ - **Alpha release date**: Feb 2018
+ - **Estimated date for beta release**: Apr 2018
+ - **Estimated date for release candidate**: EO2Q/2018
+
 # Overview
 
 **OnixJS** is the brand new **Node.JS Real-Time Framework**, built from scratch to address goals like *High-Availability, High-Performance, Security, Flexibility, and Stability*.
