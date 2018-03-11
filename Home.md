@@ -10,7 +10,7 @@ In here you will be able to learn how to install and create an entire project us
 
 **OnixJS** is the brand new **Node.JS Real-Time Framework**, built from scratch to address goals like *High-Availability, High-Performance, Security, Flexibility, and Stability*.
 
-# OnixJS Applications / MicroServices
+# OnixJS Applications / SOA Services
 
 The **OnixJS Platform** will allow you to create **SOA Services** represented as `OnixJS Applications`.
 
