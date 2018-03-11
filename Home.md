@@ -16,7 +16,7 @@ The **OnixJS Platform** will allow you to create **SOA Services** represented as
 
 Each of these Applications will run in their own system process, independent from any other app. Therefore if there is any crash on any of your applications, the rest of them will continue running while the **OnixJS** [Service Host] restarts the crashed application again.
 
-A complete system is composed of multiple **OnixJS Applications**, each of these applications must be loosely coupled to others, it must not depend on other applications to start up its own process, and even-though these **SOA Services^^ are able to freely communicate, their inter-dependency should be subtle.
+A complete system is composed of multiple **OnixJS Applications**, each of these applications must be loosely coupled to others, it must not depend on other applications to start up its own process, and even-though these **SOA Services** are able to freely communicate, their inter-dependency should be subtle.
 
 That is why we bring the `OnixJS Application` concept up, in order to have a correctly structured **SOA Service**, we need to add more concepts that will allow building your applications like a rock-star.
 
