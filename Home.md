@@ -14,7 +14,7 @@ In here you will be able to learn how to install and create an entire project us
 
 The **OnixJS Platform** will allow you to create **SOA Services** represented as `OnixJS Applications`.
 
-Each of these Applications will run in their own system process, independent from any other app. Therefore if there is any crash on any of your applications, the rest of them will continue running while the **OnixJS** [Host Service] restarts the crashed application again.
+Each of these Applications will run in their own system process, independent from any other app. Therefore if there is any crash on any of your applications, the rest of them will continue running while the **OnixJS** [Service Host] restarts the crashed application again.
 
 A complete system is composed of multiple **OnixJS Applications**, each of these applications must be loosely coupled to others, it must not depend on other applications to start up its own process, and even-though these **SOA Services^^ are able to freely communicate, their inter-dependency should be subtle.
 
