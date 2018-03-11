@@ -12,7 +12,7 @@ OnixJS is the brand new Node.JS Real-Time Framework, built from scratch to addre
 
 # OnixJS Applications / MicroServices
 
-The OnixJS Platform will allow you to create small back-end micro-services called `Onix Applications`.
+The OnixJS Platform will allow you to create **SOA Services** represented as `Onix Applications`.
 
 Each of these Applications will run in their own system process, independent from any other app. Therefore if there is any crash on any of your applications, the rest of them will continue running while the OnixJS manager restarts the crashed application again.
 
