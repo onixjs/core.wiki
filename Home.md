@@ -29,10 +29,17 @@ A complete system is composed of multiple **OnixJS Applications**, each of these
 
 That is why we bring the `OnixJS Application` concept up, in order to have a correctly structured **SOA Service**, we need to add more concepts that will allow building your applications like a rock-star.
 
-# OnixJS High-Level Architecture
+# OnixJS High-Level SOA Architecture
 
 ![alt text](https://raw.githubusercontent.com/onixjs/core/master/misc/onix-architecture.png "OnixJS")
 
+# OnixJS High-Level MSA Architecture
+
+> TODO
+
+# OnixJS High-Level MVC Architecture
+
+> TODO
 
 [TypeScript]: https://www.typescriptlang.org/
 [Service Host]: http://arnon.me/soa-patterns/service-host/
