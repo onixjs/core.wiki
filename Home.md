@@ -17,7 +17,7 @@ In here you will be able to learn how to install and create an entire project us
 
 # Examples
 
-> **HINT:** For now is recommended to clone and execute the examples than following the documentation steps, during alpha API Artifacts might quickly change the syntax or behavior.
+> **HINT:** For now is recommended to clone and execute the examples than following the documentation steps, during alpha API Artifacts might quickly change the syntax or behavior and the documentation might be behind of those changes.
 
 The following are examples of an OnixJS Project implementing different Front-End Frameworks [(Examples)](https://github.com/onixjs/examples)
 
