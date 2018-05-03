@@ -76,6 +76,8 @@ Alternatively, you might want to run any of our provided [examples](https://gith
 - [NativeScript](https://github.com/onixjs/examples/tree/master/onixjs-nativescript)
 - [ReactNative](https://github.com/onixjs/examples/tree/master/onixjs-reactnative)
 
+> **HINT:** You might want to have some fun by running more than 1 front-end framework at the same time and see real-time communication betweeen those frameworks.
+
 
 [TypeScript]: https://www.typescriptlang.org/
 [Service Host]: http://arnon.me/soa-patterns/service-host/
