@@ -63,7 +63,7 @@ export class RouterComponent {
   async confirmEndpoint(req: OnixHTTPRequest, res: http.ServerResponse) {
     // This user was passed from the previous middleware using @Router.Param
     console.log('Some User', req.user);
-    res.write(JSON.strinfify(req.user));
+    res.write(JSON.stringify(req.user));
     res.end();
   }
 
