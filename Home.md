@@ -14,7 +14,7 @@ $ npm install --save @onixjs/core
 ```
 
 ## OnixJS Starter
-Wiring the framework might be unnecessarily difficult, in that spirit we have created some tools that will help you easily start a project.
+Wiring the framework might be unnecessarily difficult, in that spirit we have created some tools that will help you to easily start a project.
 
 The following starter provides you with the configurations to start coding right away.
 
