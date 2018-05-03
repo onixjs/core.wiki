@@ -2,7 +2,7 @@
 
 # Description
 
-In this section you will learn how to create and configure a SOA Service Class.
+In this section, you will learn how to create and configure a SOA Service Class.
 
 A SOA Application Class is simply a container that will extend functionality from the core `Application`, in here you install modules that will be loaded within that application.
 
