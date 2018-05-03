@@ -53,7 +53,7 @@ After your starter project is up and running, you are now able to create your ow
  - [Renderers](https://github.com/onixjs/core/wiki/H.-Renderers).
  - [Components](https://github.com/onixjs/core/wiki/I.-Components).
  - [ACL Groups](https://github.com/onixjs/core/wiki/J.-ACL-Groups).
- - ACL Rules.
+ - [ACL Rules](https://github.com/onixjs/core/wiki/K.-ACL-Rules).
 
 > Install the `onixjs-snippets` plugin from your VCode or the [Marketplace](https://marketplace.visualstudio.com/items?itemName=rvargas26.onixjs-snippets#overview)
 
