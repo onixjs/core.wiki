@@ -39,13 +39,13 @@ When creating SOA Services as API RPC/Stream Services, normally you will disable
 ## API REST Services
 Since you are able to also create REST Services, these services won't be routed by the OnixJS Host. Instead, you will directly call those REST Endpoints using HTTP Calls.
 
-Therefore you actually will be required to expose those services by setting up a PORT
+Therefore you actually will be required to expose those services by setting up a PORT as follows.
 
 `onixjs.config.json`
 ```json
 {
     "apps": [
-        "MainApp@main.app:disabled",
+        "MainApp@main.app:8000",
     ]
 }
 ```
