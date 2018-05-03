@@ -22,7 +22,7 @@ export class MySOAService extends Application {}
 
 The previous example does install a `MainModule` that you might create within the `./modules` directory, but there are alternative options depending on the final purpose of your service.
 
-SOA Services can either work as [API RPC/Stream Services](https://github.com/onixjs/core/wiki/SOA-Service-Class#api-rpcstream-services), API REST Services or Rendering Services.
+SOA Services can either work as [API RPC/Stream Services](https://github.com/onixjs/core/wiki/SOA-Service-Class#api-rpcstream-services), [API REST Services](https://github.com/onixjs/core/wiki/SOA-Service-Setup#api-rest-services) or Rendering Services.
 
 ## API RPC/Stream Services
 When creating SOA Services as API RPC/Stream Services, normally you will disable the network in order to allow the OnixJS Host to handle client requests and route those requests to each of your SOA Services using STD IO Streams.
