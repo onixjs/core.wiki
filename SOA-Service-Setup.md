@@ -63,4 +63,16 @@ Alternatively, you can use your SOA Services as rendering services, which means 
 }
 ```
 
-According to the nature of your service, you will be required choose between the options above.
+According to the nature of your service, you will be required choose between the options above, but if you find useful to serve static files using your SOA Service, you will also be required to define the current working directory (CWD) since the final code won't be executed within the source of TypeScript files, within some static files directory.
+
+```js
+import { Application, SOAService } from '@onixjs/core';
+import { MainModule } from './modules/main.module';
+import * as path from 'path';
+
+@SOAService({
+  cwd: path.join(process.cwd(), 'some', 'static', 'path'),
+  modules: [MainModule]
+})
+export class MainApp extends Application {}
+```
