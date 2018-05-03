@@ -45,15 +45,15 @@ LOADED
 ## Visual Studio Code Plugin
 
 After your starter project is up and running, you are now able to create your own applications. Please consider using the visual studio code plugin that provides you with snippets to easily create your 
- - [SOA Services](https://github.com/onixjs/core/wiki/3.-SOA-Service).
- - [Modules](https://github.com/onixjs/core/wiki/4.-Modules).
- - [Datasources](https://github.com/onixjs/core/wiki/5.-Datasources).
- - [Models](https://github.com/onixjs/core/wiki/6.-Models).
- - [Service Providers](https://github.com/onixjs/core/wiki/7.-Services-(Providers)).
- - [Renderers](https://github.com/onixjs/core/wiki/8.-Renderers).
- - [Components](https://github.com/onixjs/core/wiki/9.-Components).
+ - [SOA Services](https://github.com/onixjs/core/wiki/C)-SOA-Service).
+ - [Modules](https://github.com/onixjs/core/wiki/D)-Modules).
+ - [Datasources](https://github.com/onixjs/core/wiki/E)-Datasources).
+ - [Models](https://github.com/onixjs/core/wiki/F)-Models).
+ - [Service Providers](https://github.com/onixjs/core/wiki/G)-Services-(Providers)).
+ - [Renderers](https://github.com/onixjs/core/wiki/H)-Renderers).
+ - [Components](https://github.com/onixjs/core/wiki/I)-Components).
+ - [ACL Groups](https://github.com/onixjs/core/wiki/J)-ACL-Groups).
  - ACL Rules.
- - ACL Groups.
 
 > Install the `onixjs-snippets` plugin from your VCode or the [Marketplace](https://marketplace.visualstudio.com/items?itemName=rvargas26.onixjs-snippets#overview)
 
