@@ -15,31 +15,68 @@ In this documentation will be able to learn how to install and create an entire 
 
 # Examples
 
-> **HINT:** For now is recommended to clone and execute the examples than following the documentation steps, during alpha API Artifacts might quickly change the syntax or behavior and the documentation might be behind of those changes.
+> **HINT:** For now is recommended to clone and execute the examples than following the documentation steps, during alpha API Artifacts might quickly change the syntax or behavior and the documentation might be behind of you easily start a project.
 
-The following are examples of an OnixJS Project implementing different Front-End Frameworks [(Examples)](https://github.com/onixjs/examples)
+The following starter provides you with the configurations to start coding right away.
 
-# OnixJS Applications / SOA Services
+**Download**: [OnixJS Starter](https://github.com/onixjs/starter)
 
-The **OnixJS Platform** will allow you to create **SOA Services** represented as `OnixJS Applications`.
+After you clone the starter, you will simply be required to install the dependencies.
 
-Each of these Applications will run in their own system process, independent from any other app. Therefore if there is any crash on any of your applications, the rest of them will continue running while the **OnixJS** [Service Host] restarts the crashed application again.
+```sh
+$ cd starter
+$ npm install
+```
 
-A complete system is composed of multiple **OnixJS Applications**, each of these applications must be loosely coupled to others, it must not depend on other applications to start up its own process, and even-though these **SOA Services** are able to freely communicate, their inter-dependency should be subtle.
+Then you can start the server using
 
-That is why we bring the `OnixJS Application` concept up, in order to have a correctly structured **SOA Service**, we need to add more concepts that will allow building your applications like a rock-star.
+```sh
+$ npm start
+```
 
-# OnixJS High-Level SOA Diagram
+You should be able to see something like:
 
-![alt text](https://raw.githubusercontent.com/onixjs/core/master/misc/onix-architecture.png "OnixJS")
+```sh
+Loading Onix Server Version:  1.0.0-alpha.23
+Example Component is Alive
+ONIXJS HOST LOADED: Listening on port 9000
+LOADED
+```
 
-# OnixJS High-Level MSA Diagram
+## Visual Studio Code Plugin
 
-> TODO
+After your starter project is up and running, you are now able to create your own applications. Please consider using the visual studio code plugin that provides you with snippets to easily create your 
+ - [SOA Services](https://github.com/onixjs/core/wiki/4.-SOA-Service-Setup).
+ - [Modules](https://github.com/onixjs/core/wiki/5.-SOA-Modules-Setup).
+ - [Datasources](https://github.com/onixjs/core/wiki/6.-Datasources).
+ - [Models](https://github.com/onixjs/core/wiki/7.-Models)
+ - Services.
+ - Renderers.
+ - Components.
+ - ACL Rules.
+ - ACL Groups.
 
-# OnixJS High-Level MVC Diagram
+Install the plugin from your VCode or the [Marketplace](https://marketplace.visualstudio.com/items?itemName=rvargas26.onixjs-snippets#overview)
 
-> TODO
+## Examples
+Alternatively, you might want to run any of our provided [examples](https://github.com/onixjs/examples) currently implemented in the following frameworks:
+
+### Server
+- [OnixJS Server](https://github.com/onixjs/examples/tree/master/onixjs-server)
+
+### Web
+- [Angular](https://github.com/onixjs/examples/tree/master/onixjs-ng)
+- [React](https://github.com/onixjs/examples/tree/master/onixjs-react)
+- [VueJS](https://github.com/onixjs/examples/tree/master/onixjs-vue)
+- [StencilJS](https://github.com/onixjs/examples/tree/master/onixjs-stencil)
+
+### Desktop
+- [Electron](https://github.com/onixjs/examples/tree/master/onixjs-electron)
+
+### Mobile
+- [NativeScript](https://github.com/onixjs/examples/tree/master/onixjs-nativescript)
+- [ReactNative](https://github.com/onixjs/examples/tree/master/onixjs-reactnative)
+
 
 [TypeScript]: https://www.typescriptlang.org/
 [Service Host]: http://arnon.me/soa-patterns/service-host/
