@@ -16,8 +16,17 @@ import { Module } from '@onixjs/core';
 @Module({
   models: [],
   services: [],
-  components: [],
-  renderers: []
+  renderers: [],
+  components: []
 })
 export class MainModule {}
 ```
+
+# Options
+
+- models: (Injectable) An array of OnixJS Model Classes.
+- services: (Injectable) An array of OnixJS Service Classes.
+- renderers: (Injectable) An array of OnixJS Renderer Classes.
+- components: An array of OnixJS Component Classes.
+
+How to create each of those classes will be described in their own section.
