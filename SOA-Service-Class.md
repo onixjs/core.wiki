@@ -8,7 +8,7 @@ A SOA Application Class is simply a container that will extend functionality fro
 
 You won't be required to add any functionality or logic within this class, is more likely a configuration class where as stated before you will install modules.
 
-# SOA Service Example
+## SOA Service Example
 
 ```js
 import { Application, SOAService } from '@onixjs/core';
@@ -18,4 +18,20 @@ import { MainModule } from './modules/main.module';
   modules: [MainModule]
 })
 export class MySOAService extends Application {}
+```
+
+The previous example does install a `MainModule` that you might create within the `./modules` directory, but there are alternative options depending on the final purpose of your service.
+
+SOA Services can either work as API RPC/Stream Services, REST Services or Rendering Services.
+
+# API RPC/Stream Services
+When creating SOA Services as API Services, normally you will disable the network in order to allow the OnixJS Host to handle client requests and route those requests to each of your SOA Services using STD IO Streams.
+
+`onixjs.config.json`
+```json
+{
+    "apps": [
+        "MainApp@main.app:disabled",
+    ]
+}
 ```
