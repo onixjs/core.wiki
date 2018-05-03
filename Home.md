@@ -13,9 +13,14 @@ In this documentation will be able to learn how to install and create an entire 
 
 **OnixJS** is the brand new **Node.JS Real-Time Framework**, built from scratch to address goals like *High-Availability, High-Performance, Security, Flexibility, and Stability*.
 
-# Examples
+# Installation
 
-> **HINT:** For now is recommended to clone and execute the examples than following the documentation steps, during alpha API Artifacts might quickly change the syntax or behavior and the documentation might be behind of you easily start a project.
+```sh
+$ npm install --save @onixjs/core
+```
+
+## OnixJS Starter
+Wiring the framework might be unnecessarily difficult, in that spirit we have created some tools that will help you easily start a project.
 
 The following starter provides you with the configurations to start coding right away.
 
