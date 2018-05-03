@@ -51,7 +51,7 @@ After your starter project is up and running, you are now able to create your ow
  - [Models](https://github.com/onixjs/core/wiki/6.-Models).
  - [Service Providers](https://github.com/onixjs/core/wiki/7.-Services-(Providers)).
  - [Renderers](https://github.com/onixjs/core/wiki/8.-Renderers).
- - Components.
+ - [Components](https://github.com/onixjs/core/wiki/9.-Components).
  - ACL Rules.
  - ACL Groups.
 
