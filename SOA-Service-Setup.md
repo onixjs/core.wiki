@@ -49,3 +49,18 @@ Therefore you actually will be required to expose those services by setting up a
     ]
 }
 ```
+
+
+## Rendering Services
+Alternatively, you can use your SOA Services as rendering services, which means that you actually are able not only to build API related services, but you are able to serve static files. Of course, that will also require enabling the network by setting up a network port.
+
+`onixjs.config.json`
+```json
+{
+    "apps": [
+        "MainApp@main.app:8000",
+    ]
+}
+```
+
+According to the nature of your service, you will be required choose between the options above.
