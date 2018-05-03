@@ -24,8 +24,22 @@ The previous example does install a `MainModule` that you might create within th
 
 SOA Services can either work as [API RPC/Stream Services](https://github.com/onixjs/core/wiki/SOA-Service-Class#api-rpcstream-services), API REST Services or Rendering Services.
 
-# API RPC/Stream Services
-When creating SOA Services as API Services, normally you will disable the network in order to allow the OnixJS Host to handle client requests and route those requests to each of your SOA Services using STD IO Streams.
+## API RPC/Stream Services
+When creating SOA Services as API RPC/Stream Services, normally you will disable the network in order to allow the OnixJS Host to handle client requests and route those requests to each of your SOA Services using STD IO Streams.
+
+`onixjs.config.json`
+```json
+{
+    "apps": [
+        "MainApp@main.app:disabled",
+    ]
+}
+```
+
+## API REST Services
+Since you are able to also create REST Services, these services won't be routed by the OnixJS Host. Instead, you will directly call those REST Endpoints using HTTP Calls.
+
+Therefore you actually will be required to expose those services by setting up a PORT
 
 `onixjs.config.json`
 ```json
