@@ -48,8 +48,8 @@ After your starter project is up and running, you are now able to create your ow
  - [SOA Services](https://github.com/onixjs/core/wiki/3.-SOA-Service-Setup).
  - [Modules](https://github.com/onixjs/core/wiki/4.-SOA-Modules-Setup).
  - [Datasources](https://github.com/onixjs/core/wiki/5.-Datasources).
- - [Models](https://github.com/onixjs/core/wiki/6.-Models)
- - Services.
+ - [Models](https://github.com/onixjs/core/wiki/6.-Models).
+ - [Service Providers](https://github.com/onixjs/core/wiki/7.-Services-(Providers)).
  - Renderers.
  - Components.
  - ACL Rules.
