@@ -27,7 +27,7 @@ $ cd starter
 $ npm install
 ```
 
-Then you can start the server using
+Then you can start the server using:
 
 ```sh
 $ npm start
