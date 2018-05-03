@@ -8,4 +8,14 @@ A SOA Application Class is simply a container that will extend functionality fro
 
 You won't be required to add any functionality or logic within this class, is more likely a configuration class where as stated before you will install modules.
 
-# SOA
+# SOA Service Example
+
+```js
+import { Application, SOAService } from '@onixjs/core';
+import { MainModule } from './modules/main.module';
+
+@SOAService({
+  modules: [MainModule]
+})
+export class MySOAService extends Application {}
+```
