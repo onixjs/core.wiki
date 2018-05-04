@@ -46,7 +46,7 @@ LOADED
 ## Visual Studio Code Plugin
 
 After your starter project is up and running, you are now able to create your own applications. Please consider using the visual studio code plugin that provides you with snippets to easily create your 
- - [SOA Services](https://github.com/onixjs/core/wiki/C.-SOA-Service).
+ - [SOA Services](https://github.com/onixjs/core/wiki/C.-SOA-Services).
  - [Modules](https://github.com/onixjs/core/wiki/D.-Modules).
  - [Datasources](https://github.com/onixjs/core/wiki/E.-Datasources).
  - [Models](https://github.com/onixjs/core/wiki/F.-Models).
