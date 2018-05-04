@@ -15,7 +15,7 @@ $ npm install --save @onixjs/core
 > **HINT:** Only use this command when you want to update the core version within your project. Not recommended to start a project from scratch.
 
 ## OnixJS Starter
-Wiring the framework might be unnecessarily difficult, in that spirit we have created some tools that will help you to easily start a project.
+Wiring the framework might be unnecessarily difficult, in that spirit we have created some tools that will help you to easily start and build up a project.
 
 The following starter provides you with the configurations to start coding right away.
 
