@@ -15,7 +15,7 @@ import { Browser } from '@onixjs/sdk/dist/adapters/browser.adapters';
 
 const sdk: OnixClient = new OnixClient({
     host: 'http://127.0.0.1',
-    port: 3000,
+    port: 9000,
     adapters: {
       http: Browser.HTTP,
       websocket: Browser.WebSocket,
