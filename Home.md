@@ -59,7 +59,7 @@ After your starter project is up and running, you are now able to create your ow
 > Install the `onixjs-snippets` plugin from your VCode or the [Marketplace](https://marketplace.visualstudio.com/items?itemName=rvargas26.onixjs-snippets#overview)
 
 ## Examples
-Alternatively, you might want to run any of our provided [examples](https://github.com/onixjs/examples) currently implemented in the following frameworks:
+Alternatively, you might want to run any of our provided [examples](https://github.com/onixjs/examples) currently implementing the following frameworks:
 
 ### Server
 - [OnixJS Server](https://github.com/onixjs/examples/tree/master/onixjs-server)
