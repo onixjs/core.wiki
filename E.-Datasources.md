@@ -13,7 +13,7 @@ As the previous examples, a data source class will also be decorated but in this
 
 ```js
 import { Mongoose, Schema } from 'mongoose';
-import { IDataSource, DataSource, Constructor } from '@onixjs/core';
+import { IDataSource, DataSource, IModelRegister } from '@onixjs/core';
 
 @DataSource()
 export class MongooseDatasource implements IDataSource {
@@ -28,8 +28,9 @@ export class MongooseDatasource implements IDataSource {
     return this.mongoose.disconnect();
   }
 
-  register(Class: Constructor, model, schema): any {
-    return this.mongoose.model(Class.name, schema);
+  async register(register: IModelRegister) {
+    register.model = this.mongoose.model(register.class.name, register.schema);
+    return register;
   }
 }
 ```
